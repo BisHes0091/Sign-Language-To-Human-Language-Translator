@@ -1,0 +1,14 @@
+# Core ML and math libs
+tensorflow==2.10.1
+keras==2.10.0
+numpy==1.23.5
+
+# Computer vision + hand tracking
+opencv-python==4.8.1.78
+cvzone==1.5.6
+mediapipe==0.9.3.0
+
+# Speech + utilities
+pyttsx3==2.90
+pyenchant==3.2.2
+pillow==10.0.0
